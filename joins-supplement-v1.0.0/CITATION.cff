@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this computational supplement, please cite it and the associated manuscript."
+title: "Sharp Choice-Number Thresholds for Graph Joins and Quantitative Extremal Theory of Minimal Hitting Sets: Computational Supplement"
+type: software
+version: 1.0.0
+date-released: 2026-12-11
+authors:
+  - family-names: Allagan
+    given-names: Julian
+  - family-names: Bobga Jr.
+    given-names: Benkam
+  - family-names: Pereyra
+    given-names: Kevin
+  - family-names: Ngwane
+    given-names: Fidele F.
+  - family-names: Gao
+    given-names: Shanzhen
